@@ -22,5 +22,5 @@ Exercises and notes from the book by Hwu, Kirk and El Hajj (4th ed.), following 
 
 ```bash
 # Windows: run from an x64 Native Tools prompt for VS
-nvcc -arch=sm_120 -o app file.cu && ./app
+nvcc -o app file.cu && ./app
 ```
