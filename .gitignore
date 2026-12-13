@@ -1,0 +1,11 @@
+# Book PDFs (copyrighted, keep local only)
+books/
+*.pdf
+
+# Build outputs
+*.exe
+*.obj
+*.exp
+*.lib
+*.o
+*.out
