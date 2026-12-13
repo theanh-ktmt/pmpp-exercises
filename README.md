@@ -8,7 +8,7 @@
 ![C++](https://img.shields.io/badge/C%2B%2B-CUDA-00599C?logo=cplusplus&logoColor=white)
 ![Status](https://img.shields.io/badge/status-in%20progress-orange)
 
-[📖 Book](#-resources) · [🎥 Course](#-resources) · [🛠️ Setup](#%EF%B8%8F-setup) · [🗺️ Progress](#%EF%B8%8F-progress)
+[📖 Book](#-resources) · [🎥 Course](#-resources) · [🛠️ Setup](#%EF%B8%8F-setup)
 
 </div>
 
@@ -56,47 +56,6 @@ nvcc -arch=sm_120 -o app file.cu
 ```
 
 > 💡 Always check the result of kernel launches with `cudaGetLastError()`. A failed launch can silently leave your output unchanged.
-
----
-
-## 🗺️ Progress
-
-Exercises will be added in a folder per chapter (`ch02/`, `ch03/`, ...).
-
-### Part I: Fundamental Concepts
-
-- [ ] **Ch 1** Introduction
-- [ ] **Ch 2** Heterogeneous data parallel computing
-- [ ] **Ch 3** Multidimensional grids and data
-- [ ] **Ch 4** Compute architecture and scheduling
-- [ ] **Ch 5** Memory architecture and data locality
-- [ ] **Ch 6** Performance considerations
-
-### Part II: Parallel Patterns
-
-- [ ] **Ch 7** Convolution
-- [ ] **Ch 8** Stencil
-- [ ] **Ch 9** Parallel histogram
-- [ ] **Ch 10** Reduction
-- [ ] **Ch 11** Prefix sum (scan)
-- [ ] **Ch 12** Merge
-
-### Part III: Advanced Patterns and Applications
-
-- [ ] **Ch 13** Sorting
-- [ ] **Ch 14** Sparse matrix computation
-- [ ] **Ch 15** Graph traversal
-- [ ] **Ch 16** Deep learning
-- [ ] **Ch 17** Iterative MRI reconstruction
-- [ ] **Ch 18** Electrostatic potential map
-- [ ] **Ch 19** Parallel programming and computational thinking
-
-### Part IV: Advanced Practices
-
-- [ ] **Ch 20** Programming a heterogeneous computing cluster
-- [ ] **Ch 21** CUDA dynamic parallelism
-- [ ] **Ch 22** Advanced practices and future evolution
-- [ ] **Ch 23** Conclusion and outlook
 
 ---
 
