@@ -9,3 +9,6 @@ books/
 *.lib
 *.o
 *.out
+
+# Editor settings (machine-specific paths)
+.vscode/
