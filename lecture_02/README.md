@@ -1,4 +1,4 @@
-# Chapter 2: Heterogeneous data parallel computing
+# Lecture 2: Heterogeneous data parallel computing
 
 ## vecadd
 

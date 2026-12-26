@@ -18,9 +18,20 @@
 
 Exercises and notes from the book by Hwu, Kirk and El Hajj (4th ed.), following the lectures by Izzat El Hajj. The book PDF is not included because of copyright.
 
+## Lectures
+
+| Folder | Topic |
+|---|---|
+| [lecture_02](lecture_02) | Heterogeneous data parallel computing (vector add) |
+| [lecture_03](lecture_03) | Multidimensional grids and data (rgb2gray, blur, matmul) |
+| [lecture_04](lecture_04) | Compute architecture and scheduling (device properties) |
+
+Each folder has its own README with build commands and results.
+
 ## Quick start
 
-```bash
+```powershell
 # Windows: run from an x64 Native Tools prompt for VS
-nvcc -o app file.cu && ./app
+nvcc -O2 -o app file.cu
+.\app
 ```

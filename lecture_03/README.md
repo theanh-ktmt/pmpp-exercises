@@ -1,4 +1,4 @@
-# Chapter 3: Multidimensional grids and data
+# Lecture 3: Multidimensional grids and data
 
 Each program runs the CPU and GPU versions, then checks the results match.
 Results are from the second run, times in ms.
